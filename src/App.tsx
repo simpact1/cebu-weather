@@ -314,6 +314,10 @@ export function WeatherPage() {
       </section>
       <p className="foot-partner">
         <span className="foot-partner-label">세부여행플래너</span>
+        <ExternalLink href={PARTNER_LINKS.hub}>세부여행플래너 홈</ExternalLink>
+        <span className="foot-dot" aria-hidden>
+          ·
+        </span>
         <ExternalLink href={PARTNER_LINKS.naverBlog}>세부여행꿀팁들</ExternalLink>
         <span className="foot-dot" aria-hidden>
           ·
@@ -332,57 +336,6 @@ export function WeatherPage() {
         postUrl={typhoonImpacts[0]?.postUrl}
       />
       <div className="app">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "세부·보홀 우기는 언제인가요?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "대체로 6~11월에 태풍·열대 저기압의 영향이 잦고, 스콜이 비교적 자주 옵니다. 일기예보와 해상 특보를 함께 보는 것이 좋습니다.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "세부 몇 월에 가면 좋나요?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "건기(대략 12~5월)는 비가 적은 날이 많아 해변·섬 투어에 유리한 경우가 많습니다. 우기(6~11월)는 비가 잦을 수 있으나 가격·혼잡도는 상대적으로 나을 수 있습니다.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "호핑은 날씨가 어떨 때 비추천인가요?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "강한 바람·높은 파도·태풍·저기압이 가까울 때는 출항이 제한되거나 위험할 수 있습니다. 풍속·유효파고 안내와 현지 업체 판단을 따르세요.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "보홀 페리 결항되기 쉬운 기간은 언제인가요?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "몬순·태풍 외곽·강풍 예보가 발생하는 우기(6~11월)에 결항·지연이 발생할 수 있습니다. 날씨가 안 좋을 때는 전화나 페이스북 등을 통해 결항 여부를 확인하세요.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "세부 자외선은 언제 가장 강한가요?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "적도에 가까워 연중 UV 지수가 높게 나오는 날이 많습니다. 하늘이 흐려도 UV는 남을 수 있어 모자·선크림·한낮 회피를 권장합니다.",
-                },
-              },
-            ],
-          }),
-        }}
-      />
       <header className="hero">
         <p className="eyebrow">Philippines · Cebu</p>
         <h1>세부·보홀 실시간 날씨·예보 정보</h1>

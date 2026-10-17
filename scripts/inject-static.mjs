@@ -46,6 +46,10 @@ function buildSection() {
   );
 
   return `<section id="weather-seo-content" aria-label="세부 날씨 정보">
+  <header class="hero">
+    <h1>세부·보홀 실시간 날씨·예보 정보</h1>
+    <p class="sub">필리핀 세부·보홀 기준 실시간 날씨와 관련 여행팁입니다. 태풍·지진 정보, 투어 가능 여부, 월별 날씨, 자주 묻는 질문을 한눈에 확인하세요.</p>
+  </header>
   <h2>세부 날씨 — 지역별 실시간 날씨 확인</h2>
   <ul>
 ${placeItems}
@@ -58,6 +62,7 @@ ${tipEntries}
   <ul>
 ${spotItems}
   </ul>
+  <p><a href="https://cebuplanner.com">세부여행플래너 홈 — 세부 여행 앱 전체 보기</a></p>
 </section>`;
 }
 

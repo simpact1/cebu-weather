@@ -1,0 +1,33 @@
+# 세부날씨 여행팁 (세부여행플래너)
+
+> 필리핀 세부·막탄·보홀 실시간 날씨, 7일 예보, 태풍·지진 정보, 투어 가능 여부, 월별 날씨, 자주 묻는 질문을 한국어로 제공하는 무료 웹앱입니다. 세부여행플래너(https://cebuplanner.com)가 운영합니다.
+
+## 주요 기능
+- 세부시티·막탄·오슬롭·모알보알·보홀 지역별 실시간 날씨
+- 세부 기준 7일 예보, 파도·해수 온도
+- 필리핀 주변 태풍·지진 정보 (GDACS 기반)
+- 호핑·고래상어 등 투어 가능 여부 참고
+- 세부·보홀 월별 날씨, 자주 묻는 질문
+
+## 데이터 출처
+- 기온·습도·풍속·강수 확률·7일 예보: Open-Meteo 예보 API
+- 파도·해수 온도: Open-Meteo Marine API
+- 지진·태풍 이벤트: GDACS
+- 공식 기상 특보는 필리핀 기상청(PAGASA) 발표를 확인하세요: https://bagong.pagasa.dost.gov.ph/
+
+## 주요 페이지
+- [세부 날씨 홈](https://weather.cebuplanner.com/)
+
+## 세부여행플래너 다른 앱
+- [세부여행플래너 허브](https://cebuplanner.com)
+- [환전·환율](https://exchange.cebuplanner.com)
+- [가볼만한곳](https://activity.cebuplanner.com)
+- [막탄 맛집](https://cebu-matzip.cebuplanner.com)
+- [여행일정](https://schedule.cebuplanner.com)
+- [세부숙소](https://hotel.cebuplanner.com)
+- [교통정보](https://transport.cebuplanner.com)
+- [세부 기본정보](https://info.cebuplanner.com)
+
+## 문의·예약
+- 카카오톡 채널: https://pf.kakao.com/_xcjmfj
+- 네이버 블로그: https://blog.naver.com/aalove0902

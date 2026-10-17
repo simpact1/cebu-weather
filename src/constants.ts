@@ -12,6 +12,7 @@ export const FORECAST_PLACE = WEATHER_PLACES[0];
 
 /** 세부여행플래너 연락·콘텐츠 */
 export const PARTNER_LINKS = {
+  hub: "https://cebuplanner.com",
   naverBlog: "https://m.blog.naver.com/aalove0902",
   /** 태풍·악천후 시 호핑·오슬롭 등 대체 일정 안내 글 */
   naverBlogTyphoonTourAlternatives:
