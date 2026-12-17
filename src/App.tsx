@@ -605,9 +605,11 @@ export function WeatherPage() {
             <TyphoonImpactList impacts={typhoonImpacts} stale={typhoonStale} />
           ) : typhoonStatus === "error" ? (
             <p className="muted typhoon-one">
-              태풍 정보를 확인할 수 없습니다.{" "}
-              <ExternalLink href="https://bagong.pagasa.dost.gov.ph/">PAGASA</ExternalLink> 공식 사이트에서 직접 확인해
-              주세요.
+              <strong>최신 태풍 정보 확인 불가</strong> —{" "}
+              <ExternalLink href="https://bagong.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin">
+                필리핀 기상청(PAGASA) 특보
+              </ExternalLink>
+              에서 직접 확인해 주세요.
             </p>
           ) : (
             <p className="typhoon-one">

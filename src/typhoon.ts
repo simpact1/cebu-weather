@@ -1,4 +1,5 @@
-const STALE_AFTER_MS = 40 * 60 * 1000;
+// 서버는 1시간 지난 정보를 요청 시 다시 확인한다. 이보다 오래됐다면 갱신에 문제가 있는 것.
+const STALE_AFTER_MS = 90 * 60 * 1000;
 
 export type TyphoonStatus = "loading" | "direct" | "indirect" | "no-impact" | "error";
 
@@ -47,6 +48,7 @@ export async function getPhilippinesTyphoonStatus(): Promise<TyphoonResult> {
     const age = Date.now() - Date.parse(data.lastChecked);
     if (!Number.isNaN(age) && age > STALE_AFTER_MS) {
       result.stale = true;
+      if (result.status === "no-impact") result.status = "error";
     }
   }
 
