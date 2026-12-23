@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import ExternalLink from "./components/ExternalLink";
 import GdacsSection from "./components/GdacsSection";
+import NewsBanner from "./components/NewsBanner";
 import TyphoonBanner from "./components/TyphoonBanner";
 import { FORECAST_PLACE, PARTNER_LINKS, WEATHER_PLACES } from "./constants";
 import { buildTourRows, tourStatusLabel } from "./tourFeasibility";
@@ -344,6 +345,8 @@ export function WeatherPage() {
           {loading ? "불러오는 중…" : "새로고침"}
         </button>
       </header>
+
+      <NewsBanner />
 
       <main className="grid">
         <div style={{

@@ -174,3 +174,44 @@ button {
   color: rgba(165, 243, 252, 0.95);
   min-width: 0;
 }
+
+/* 홈페이지 최신 소식 알림 */
+.news-banner {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+}
+
+.news-banner__item {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius);
+  border: 2px solid var(--accent);
+  background: rgba(4, 47, 46, 0.78);
+  color: var(--text);
+  text-decoration: none;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+
+.news-banner__item:hover,
+.news-banner__item:focus-visible {
+  background: rgba(4, 47, 46, 0.95);
+}
+
+.news-banner__label,
+.news-banner__more {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.news-banner__title {
+  font-size: 1.05rem;
+}
+
+.news-banner__summary {
+  font-size: 0.92rem;
+}
